@@ -1,0 +1,7 @@
+# Core
+n8ntocode>=0.1.0
+requests>=2.28.0
+python-dotenv>=1.0.0
+
+# Integrations
+openai>=1.0.0
